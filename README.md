@@ -1,6 +1,10 @@
 # DistilBERT Data-Efficiency Study on IMDb
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sayed-Tayyaba/distilbert-data-efficiency/blob/main/DistilBERT_Data_Efficiency.ipynb)
+
 An experimental investigation into the relationship between labeled training data availability and pretrained transformer performance in sentiment classification.
+
+
 
 ## Research Motivation
 
