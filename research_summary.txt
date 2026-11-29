@@ -1,0 +1,33 @@
+
+DISTILBERT DATA-EFFICIENCY STUDY
+================================
+
+Dataset: IMDb Movie Reviews
+Model: DistilBERT
+Training sizes: 250, 1000, 3000
+Testing samples: 1000
+Epochs: 1
+Random seed: 42
+Maximum sequence length: 128
+
+Accuracy with 250 samples:
+51.50%
+
+Accuracy with 3000 samples:
+82.80%
+
+Accuracy difference (3000 minus 250):
+31.30 percentage points
+
+Total misclassified reviews (3000-sample model):
+172
+
+Training data reduction:
+91.67%
+
+Limitations:
+- Single random seed
+- One training epoch
+- Reduced training and testing datasets
+- Reviews truncated to 128 tokens
+- Different numbers of optimization steps
